@@ -1,12 +1,12 @@
 # Particle-Diffusion
 Project 6 for PH 385
 
-Controls: 
-Space = pause, 
-Up/Down = speed, 
-R = reset, 
-G = record frames, 
-Esc = quit
+Controls: <br>
+Space = pause, <br>
+Up/Down = speed, <br>
+R = reset, <br>
+G = record frames, <br>
+Esc = quit<br>
 
 Gif of the Simulation Running:
 
